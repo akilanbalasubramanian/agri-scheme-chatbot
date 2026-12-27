@@ -5,6 +5,8 @@ import sys
 import certifi
 import threading
 import traceback
+import multiprocessing
+import signal
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Dict, List, Literal, Optional
@@ -141,12 +143,20 @@ def graph_sample(limit: int = 40):
 
 
 def _stop_backend_process() -> None:
-    """Gracefully stop Uvicorn, with hard fallback so Windows Command Prompt exits cleanly."""
-    print("[API] Shutdown signal received from frontend. Stopping backend...")
+    """Stop the FastAPI worker and, if launched with --reload, its parent WatchFiles reloader."""
+    print("[API] Shutdown signal received from frontend. Stopping backend...", flush=True)
+
+    # If running as a Uvicorn --reload child worker, stop the parent reloader process too
+    parent = multiprocessing.parent_process()
+    if parent is not None and parent.pid:
+        try:
+            os.kill(parent.pid, signal.SIGTERM)
+        except OSError:
+            pass
+
     if _uvicorn_server is not None:
         _uvicorn_server.should_exit = True
-        # Safety fallback in case a keep-alive connection delays shutdown
-        threading.Timer(1.5, lambda: os._exit(0)).start()
+        threading.Timer(1.0, lambda: os._exit(0)).start()
     else:
         os._exit(0)
 
