@@ -1,0 +1,4059 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "entity_type": "Scheme",
+      "id": "Tamil Nadu Agricultural Schemes (Paddy)"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "Paddy"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "State Level Schemes"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Central Schemes"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Tamil Nadu"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Agriculture Schemes"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Assistance to the farmers for quality seed production"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Seed Multiplication Scheme of Paddy"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Incentive for all seeds produced by farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers who produce and supply seeds to the Department of Agriculture on Contract basis"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant Agricultural officer at the Village Level"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Paddy Premium for the production of Certified class seeds"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2/- per Kg of seed"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Preference will be given to farm women groups, Farmers Interest Groups"
+    },
+    {
+      "entity_type": "Document",
+      "id": "guidelines given by the field level functionaries / Seed Certification officers"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant Director of Agriculture at the Block Level"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Joint Director of Agriculture at the District Level"
+    },
+    {
+      "entity_type": "Document",
+      "id": "source seed supplied by the Department of Agriculture through the Agricultural Extension Centres"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Cereals Development Programme - Paddy"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.5 per kg of paddy seeds"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50% cost whichever is less"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Small/Marginal women farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "30% flow assured to SC/ST"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Demonstrations on System of Rice Intensification"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs 3000 per demonstration of 0.4 Ha each"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai"
+    },
+    {
+      "entity_type": "Document",
+      "id": "None specified"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Integrated Pest Management Demonstration cum Training"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.17,000 includes Honororium, Training material and conduct of field days"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "30 farmers per training (Farmers Field School)"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Demonstrations Paddy SRI (1 ha)"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% subsidy (or) Rs.6,000/-"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10)"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Joint Director of Agriculture"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Seed Village Scheme"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Foundation / Certified seeds of Paddy"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers in the State willing to produce quality seeds"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Training on seed production technology"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50% cost for production of quality Seeds"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers who receive seeds from the department"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "8000 training per year"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50 farmers per training"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Storage Bin"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Application Form"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.3000/- for 20 qtl bin"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.1500/- for 10 qtl bin"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "33% cost of bin"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2000/- for 20 qtl bin"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.1000/- for 10 qtl bin"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "25% cost of bin"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "National food security mission rice"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Nagapattinam"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Pudukkottai"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Ramnad"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Sivaganga"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Tiruvarur"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "National Food Security Mission Rice"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "Rice"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Demonstration on improved package of practice"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2500/-"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "0.4 ha or 50% cost whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Demonstration on SRI"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.3000/-"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Demonstration on Hybrid rice technology"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Production incentive Hybrid rice seeds"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.1000/-qtl"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Distribution subsidy of Hybrid rice seeds"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2000/-qtl or 50% cost whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Incentives for Micro Nutrients"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.500/-ha or 50% cost whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Incentives for Conoweeder and other Farm Implements"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.3000/- implement per farmer or 50% cost whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Plant Protection Chemicals and Bio-Pesticides"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50% subsidy or Rs.500/- ha whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Distribution of Transplanter"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.70,000/- or 50% cost whichever is less"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers in the National Food Security Mission Rice districts"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Transplanter"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.70,000"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50%"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "33% to SF/MF/Women farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "16% to SC farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "8% to ST farmers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "five hectare per farmer"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Agricultural Mechanisation Programme"
+    },
+    {
+      "entity_type": "Location",
+      "id": "All Districts (Except Chennai)"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc."
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Land Development Scheme"
+    },
+    {
+      "entity_type": "Location",
+      "id": "All Districts"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Land Shaping"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Land Levelling"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Land Reclamation"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Ploughing"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Puddling"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Paddy Harvesting by Combine Harvester"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Hire charges of machinery"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers of all categories"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agricultural Engineering Department"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant Executive Engineer, AED in the Revenue Division"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Executive Engineer, AED in the District"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Superintending Engineer, AED in the Region"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Phone 2435 2686 , 2435 2622"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Assistant Executive Engineer , AED in the Revenue Division"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Executive Engineer , AED in District"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Superintending Engineer , AED in the Region"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Machinery are allotted on priority basis"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "National Agriculture Development Programme (NADP)"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Agricultural Mechanisation"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Introduction of newly developed agricultural machinery / implements"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Popularising conventional machinery / implements"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Dry Land Development"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Plastic lined farm pond with portable sprinkler unit"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Unlined farm pond"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Compartmental Bunding"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Establishment of land resources inventory and GIS data base"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Digitisation of cadastral maps of potential crop growing villages"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Cadastral maps of potential crop growing villages"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50% subsidy for newly developed agricultural implements"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "25% subsidy for conventional machinery"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Rain Water Harvesting and Runoff Management Programme"
+    },
+    {
+      "entity_type": "Location",
+      "id": "All Districts (Except Chennai and Nilgiris)"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "NABARD assisted Rain Water Harvesting Programme"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Kanchipuram, Thiruvallur, Villupuram, Cuddalore, Vellore, Salem, Erode, Namakkal, Trichy, Perambalur, Karur, Dindigul, Theni, Virudhunagar, Ramnad, Sivaganga, Thoothukudi, Coimbatore and Nilgiris"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Percolation ponds"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Major, medium and minor check dams"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Farm Ponds"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Rejuvenation of unused wells"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Village tanks / Ooranies"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% grant on community lands"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "90% subsidy on patta lands"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "10% beneficiary contribution on community lands"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "5% beneficiary contribution for SC/ST on community lands"
+    },
+    {
+      "entity_type": "Location",
+      "id": "All Districts (except Chennai)"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Replacement of old Pumpsets with new Pumpsets"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Replacement of old, inefficient electrical pumpsets with new BIS pumpsets and Renewal of Electrical accessories"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Pump sets below 5 HP"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Pump sets of 5 HP & above"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Cost of renewal of panel and other electrical accessories"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.3500 or 50% of the cost of the pump set Whichever is less"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2500 or 25% of the cost of the pump set Whichever is less"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.6000 or 50% of the cost of the pump set Whichever is less"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.5000 or 25% of the cost of the pump set Whichever is less"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.1500 or 50% of the cost of panel Whichever is less"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.800/- per ha"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2200/- per ha"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Seeds and other key inputs"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Conoweeder and Marker"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "3000 Women Self Help Groups"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.7400/- per women group"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Phone 2435 2686, 2435 2622"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Crop Insurance Scheme"
+    },
+    {
+      "entity_type": "Department",
+      "id": "State Government"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% by State Government"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agriculture Department"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "25 major crops"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmers enrolled in this insurance scheme"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.100.00 lakhs"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Material"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Loan"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Subsidy"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Any farmer"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agriculture department"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "local self government institutions"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "National Agricultural Insurance Scheme (NAIS)"
+    },
+    {
+      "entity_type": "Location",
+      "id": "Kerala"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Central & State Government"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50:50 sharing basis between central and state government"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agricultural Insurance Corporation"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.1.50 crores"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "paddy"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "banana"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "tapioca"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "ginger"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "turmeric"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "pineapple"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.0.25 crores"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Individual, Community, other"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.200 lakhs"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Individual"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Community"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Other"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Any farmer covered under this insurance programme"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Schemes for Integrated Pest Management System"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agriculture Department of Government of Kerala"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Details of Schemes for Integrated Pest Management System"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Keep pests and diseases of crops below Economic Threshold level"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Integrated Pest Management System"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Biocontrol measures"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Constant pest surveillance and monitoring"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Creating awareness among farmers on pests and diseases"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs. 50.00 lakh"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Department of Agriculture and the concerned Panchayat"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Sustainable Development of Rice Based Farming System"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.2300.00 lakhs"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Increase average productivity of rice to around 3 tonnes per hectare"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Family"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Women"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Children"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Any farmer engaged in cultivation of rice"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Local Self Government Institutions"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Rashtriya Krishi Vikas Yojana (RKVY)"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Central Government"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% Grant"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Government of Kerala"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Rejuvenate agriculture sector"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs.6011.10 lakhs"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Provide incentives to the State for increasing public investment in agriculture and allied sectors"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Ensure agriculture plans are based on agro-climatic conditions"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Reflect local needs/crops/priorities in agricultural plans"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Reduce yield gaps in important crops"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Maximise returns to farmers in agriculture and allied sectors"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Bring about quantifiable changes in production and productivity"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Department of Agriculture"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Agriculture plans preparation"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Agriculture plans"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Agriculture Department and Local Self Governments"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Marco Management Rice Development Schemes"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Seed production programmes"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Land and other infrastructure development"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Assistance for purchase of HYV seed"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Assistance for soil ameliorants"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Plant protection in rice"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Promotion of INM in rice"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Assistance for seedicides"
+    },
+    {
+      "entity_type": "Component",
+      "id": "4% annual growth in the agriculture sector"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Ministry of Agriculture"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "concerned State Agriculture Departments"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "insurance coverage and financial support"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "farmers"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Department of Agriculture and Cooperation"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Minikit Programme for Rice"
+    },
+    {
+      "entity_type": "Crop",
+      "id": "newly released hybrid/high yielding varieties"
+    },
+    {
+      "entity_type": "Department",
+      "id": "State Departments of Agriculture"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Promotion of Integrated Pest Management"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Master Trainers"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Extension Workers"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "Plant Protection Adviser"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Directorate of Plant Protection, Quarantine & Storage, Govt. of India"
+    },
+    {
+      "entity_type": "Document",
+      "id": "01295413985"
+    },
+    {
+      "entity_type": "Document",
+      "id": "0129-5412125"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Gramin Bhandaran Yojna"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Creation of scientific storage capacity"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Promotion of grading, standardization and quality control"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Prevention of distress sale"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Group of financial institutions/banks"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Agricultural marketing infrastructure"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Pledge Loan Scheme"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Rs. 50000 or 60% of agricultural produce value"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "8% and 12.5%"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "90 days"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Pledge of agricultural produce"
+    },
+    {
+      "entity_type": "Location",
+      "id": "132 markets"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Institutional Credit Facilities"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Small and marginal farmers"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "4 percent"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Institutional Credit"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Co-operatives"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Commercial Banks"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Regional Rural Banks"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Short term loans"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Medium term loans"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Long term credit facilities"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All categories of farmers"
+    },
+    {
+      "entity_type": "Component",
+      "id": "CropLoan"
+    },
+    {
+      "entity_type": "Component",
+      "id": "To meet cultivation expenses for various crops as short-term loan"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "18 months"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Produce Marketing Loan"
+    },
+    {
+      "entity_type": "Component",
+      "id": "To help farmers to store produce on their own to avoid distress sale"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "6 months"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Kisan Credit Card Scheme (KCCS)"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All agriculture clients having good track record for the last two years."
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Minimum credit limit is Rs. 3000/-"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Credit limit is based on operational land holding, cropping pattern and scale of finance."
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Valid for 3 years subject to annual review."
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Covers personal insurance against death for maximum amount of Rs. 50,000"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Covers personal insurance against permanent disability for maximum amount of Rs. 25,000"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Agricultural Term Loan"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All categories of farmers (small/medium and agricultural labourers)"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Necessary experience in the activity and required area"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Direct finance to farmers"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "3 to 15 years"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Integrated Cereal Development Programme (ICDP)-Rice"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% central sponsored"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Field Demonstration"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Farmers Field School"
+    },
+    {
+      "entity_type": "Component",
+      "id": "IPM Demonstration"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Seed Distribution"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Farmers Training"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Sprayer P.P. Equipment"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Hand Tool"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Farm Implements"
+    },
+    {
+      "entity_type": "Component",
+      "id": "Power Tiller"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "Individual, Family, Community, Women, other"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "25% of the cost or the present subsidy level approved under the schemes"
+    },
+    {
+      "entity_type": "ContactOfficer",
+      "id": "District Agriculture Officer"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "100% funding by the Government of India"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All states"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Department of Agriculture & Cooperation"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Minimum support price scheme"
+    },
+    {
+      "entity_type": "Scheme",
+      "id": "Minimum Support Price Scheme"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "Minimum Support Price"
+    },
+    {
+      "entity_type": "Department",
+      "id": "Commission for Agricultural Costs and Prices"
+    },
+    {
+      "entity_type": "Department",
+      "id": "National Agricultural Co-operative Marketing Federation - NAFED"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "1000"
+    },
+    {
+      "entity_type": "Eligibility",
+      "id": "All farmers loanee and non-loanee"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50 percent in premium"
+    },
+    {
+      "entity_type": "Department",
+      "id": "General Insurance Corporation of India (GIC)"
+    },
+    {
+      "entity_type": "Document",
+      "id": "Sum insured may extend to the value of threshold yield of the area insured"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "50 percent"
+    },
+    {
+      "entity_type": "SubsidyOrBenefit",
+      "id": "5 years"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "COVERS_CROP",
+      "section": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "source": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "target": "Paddy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "source": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "target": "State Level Schemes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "source": "Tamil Nadu Agricultural Schemes (Paddy)",
+      "target": "Central Schemes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_MINIMUM_SUPPORT_PRICE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Paddy",
+      "target": "1000",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes",
+      "source": "State Level Schemes",
+      "target": "Agriculture Schemes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SCHEME",
+      "section": "Schemes",
+      "source": "Tamil Nadu",
+      "target": "State Level Schemes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Assistance to the farmers for quality seed production",
+      "target": "Seed Multiplication Scheme of Paddy",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_BENEFIT",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Incentive for all seeds produced by farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "All farmers who produce and supply seeds to the Department of Agriculture on Contract basis",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Paddy Premium for the production of Certified class seeds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Preference will be given to farm women groups, Farmers Interest Groups",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "guidelines given by the field level functionaries / Seed Certification officers",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_SOURCE",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "source seed supplied by the Department of Agriculture through the Agricultural Extension Centres",
+      "key": 0
+    },
+    {
+      "relation": "HAS_AMOUNT",
+      "section": "Schemes - 1. Assistance to the farmers for quality seed production - A. Seed Multiplication Scheme of Paddy",
+      "source": "Paddy Premium for the production of Certified class seeds",
+      "target": "Rs.2/- per Kg of seed",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes",
+      "target": "Cereals Development Programme - Paddy",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Rs.5 per kg of paddy seeds",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "All farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Small/Marginal women farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "30% flow assured to SC/ST",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "target": "Demonstrations on System of Rice Intensification",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "target": "Integrated Pest Management Demonstration cum Training",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Demonstrations on System of Rice Intensification",
+      "target": "Rs 3000 per demonstration of 0.4 Ha each",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Demonstrations on System of Rice Intensification",
+      "target": "All districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Demonstrations on System of Rice Intensification",
+      "target": "None specified",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Demonstrations on System of Rice Intensification",
+      "target": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Integrated Pest Management Demonstration cum Training",
+      "target": "Rs.17,000 includes Honororium, Training material and conduct of field days",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Integrated Pest Management Demonstration cum Training",
+      "target": "30 farmers per training (Farmers Field School)",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Integrated Pest Management Demonstration cum Training",
+      "target": "None specified",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 2. Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes - Cereals Development Programme - Paddy",
+      "source": "Integrated Pest Management Demonstration cum Training",
+      "target": "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Demonstrations Paddy SRI (1 ha)",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10)",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM ) - Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM ) - The Assistant Director of Agriculture at the Block Level",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM ) - The Joint Director of Agriculture at the District Level",
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Joint Director of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "SUBSIDY_AMOUNT",
+      "section": "Schemes - 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+      "source": "Demonstrations Paddy SRI (1 ha)",
+      "target": "100% subsidy (or) Rs.6,000/-",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Foundation / Certified seeds of Paddy",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Paddy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "All farmers in the State willing to produce quality seeds",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "None specified",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Training on seed production technology",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Storage Bin",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Application Form",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Seed Village Scheme",
+      "target": "Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Training on seed production technology",
+      "target": "50% cost for production of quality Seeds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Training on seed production technology",
+      "target": "Farmers who receive seeds from the department",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Training on seed production technology",
+      "target": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PARTICIPATION_LIMIT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Training on seed production technology",
+      "target": "8000 training per year",
+      "key": 0
+    },
+    {
+      "relation": "HAS_PARTICIPATION_LIMIT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Training on seed production technology",
+      "target": "50 farmers per training",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_AMOUNT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "Rs.3000/- for 20 qtl bin",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_AMOUNT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "Rs.1500/- for 10 qtl bin",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_PERCENTAGE",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "33% cost of bin",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_AMOUNT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "Rs.2000/- for 20 qtl bin",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_AMOUNT",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "Rs.1000/- for 10 qtl bin",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_PERCENTAGE",
+      "section": "Schemes - 4. Seed Village Scheme",
+      "source": "Storage Bin",
+      "target": "25% cost of bin",
+      "key": 0
+    },
+    {
+      "relation": "OPERATES_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "OPERATES_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "OPERATES_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "OPERATES_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "OPERATES_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Farmers of all categories",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Assistant Executive Engineer , AED in the Revenue Division",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Executive Engineer , AED in District",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Superintending Engineer , AED in the Region",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "key": 0
+    },
+    {
+      "relation": "HAS_TIME_LIMIT_FOR_IMPLEMENTATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Machinery are allotted on priority basis",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "50% subsidy for newly developed agricultural implements",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "25% subsidy for conventional machinery",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Assistant Executive Engineer, AED in the Revenue Division",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Executive Engineer, AED in the District",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "Superintending Engineer, AED in the Region",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "100% grant on community lands",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "90% subsidy on patta lands",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "10% beneficiary contribution on community lands",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "5% beneficiary contribution for SC/ST on community lands",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National food security mission rice",
+      "target": "All Districts (except Chennai)",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFIT_TYPE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Material",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFIT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Material",
+      "key": 1
+    },
+    {
+      "relation": "HAS_BENEFIT_TYPE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Loan",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFIT_TYPE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Subsidy",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Subsidy",
+      "key": 1
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Any farmer",
+      "key": 0
+    },
+    {
+      "relation": "HOW_TO_AVAIL",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Agriculture department",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Agriculture department",
+      "key": 1
+    },
+    {
+      "relation": "HOW_TO_AVAIL",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "local self government institutions",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "local self government institutions",
+      "key": 1
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "paddy",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "banana",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "tapioca",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "ginger",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "turmeric",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "pineapple",
+      "key": 0
+    },
+    {
+      "relation": "HOW_TO_AVAIL",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Department of Agriculture and the concerned Panchayat",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Any farmer engaged in cultivation of rice",
+      "key": 0
+    },
+    {
+      "relation": "AVAIL_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "AVAIL_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Local Self Government Institutions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFIT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Minikit Programme for Rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "All categories of farmers",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "CropLoan",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Produce Marketing Loan",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "District Agriculture Officer",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "National Agricultural Co-operative Marketing Federation - NAFED",
+      "key": 0
+    },
+    {
+      "relation": "PROTECTS_INTEREST_OF",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National food security mission rice",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_SCHEME",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Nagapattinam",
+      "target": "National food security mission rice",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_SCHEME",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pudukkottai",
+      "target": "National food security mission rice",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_SCHEME",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Ramnad",
+      "target": "National food security mission rice",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_SCHEME",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Sivaganga",
+      "target": "National food security mission rice",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_SCHEME",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Tiruvarur",
+      "target": "National food security mission rice",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Nagapattinam",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Nagapattinam",
+      "key": 2
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Pudukkottai",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Pudukkottai",
+      "key": 2
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Ramnad",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Ramnad",
+      "key": 2
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Sivaganga",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Sivaganga",
+      "key": 2
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Tiruvarur",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Food Security Mission Rice",
+      "target": "Tiruvarur",
+      "key": 2
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Transplanter",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "All farmers in the National Food Security Mission Rice districts",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ALLOCATION_PERCENTAGE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "33% to SF/MF/Women farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ALLOCATION_PERCENTAGE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "16% to SC farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ALLOCATION_PERCENTAGE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "8% to ST farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ASSISTANCE_LIMIT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "five hectare per farmer",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Food Security Mission Rice",
+      "target": "Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Pump sets below 5 HP",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Pump sets of 5 HP & above",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Cost of renewal of panel and other electrical accessories",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Rs.800/- per ha",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Rs.2200/- per ha",
+      "key": 0
+    },
+    {
+      "relation": "SUPPLIES_INPUTS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Seeds and other key inputs",
+      "key": 0
+    },
+    {
+      "relation": "SUPPLIES_INPUTS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Conoweeder and Marker",
+      "key": 0
+    },
+    {
+      "relation": "TARGET_CROPS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Paddy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari",
+      "key": 0
+    },
+    {
+      "relation": "DISTRIBUTES_TO",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "3000 Women Self Help Groups",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Rs.7400/- per women group",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "None specified",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Assistant Executive Engineer, AED in the Revenue Division",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Executive Engineer, AED in the District",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Superintending Engineer, AED in the Region",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "National Food Security Mission Rice",
+      "target": "Phone 2435 2686, 2435 2622",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Agriculture Department of Government of Kerala",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Details of Schemes for Integrated Pest Management System",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Keep pests and diseases of crops below Economic Threshold level",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Constant pest surveillance and monitoring",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Creating awareness among farmers on pests and diseases",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BUDGET",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Rs. 50.00 lakh",
+      "key": 0
+    },
+    {
+      "relation": "BENEFITS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "National Food Security Mission Rice",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "National Food Security Mission Rice",
+      "target": "Individual",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "National Food Security Mission Rice",
+      "target": "Family",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "National Food Security Mission Rice",
+      "target": "Community",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "National Food Security Mission Rice",
+      "target": "Women",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "National Food Security Mission Rice",
+      "target": "Children",
+      "key": 0
+    },
+    {
+      "relation": "ALLOCATES_AMOUNT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "National Food Security Mission Rice",
+      "target": "Rs.6011.10 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Department of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Agriculture plans preparation",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Agriculture plans",
+      "key": 0
+    },
+    {
+      "relation": "HOW_TO_AVAIL",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Agriculture Department and Local Self Governments",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Central Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "100% central sponsored",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Field Demonstration",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Farmers Field School",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "IPM Demonstration",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Seed Distribution",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Farmers Training",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Sprayer P.P. Equipment",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Hand Tool",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Farm Implements",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Power Tiller",
+      "key": 0
+    },
+    {
+      "relation": "BENEFICIARIES",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "Individual, Family, Community, Women, other",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "25% of the cost or the present subsidy level approved under the schemes",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "50 percent",
+      "key": 0
+    },
+    {
+      "relation": "SUBSIDY_PHASE_OUT_PERIOD",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Food Security Mission Rice",
+      "target": "5 years",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on improved package of practice",
+      "target": "Rs.2500/-",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on improved package of practice",
+      "target": "0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on SRI",
+      "target": "Rs.3000/-",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on SRI",
+      "target": "0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on Hybrid rice technology",
+      "target": "Rs.3000/-",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Demonstration on Hybrid rice technology",
+      "target": "0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Production incentive Hybrid rice seeds",
+      "target": "Rs.1000/-qtl",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Distribution subsidy of Hybrid rice seeds",
+      "target": "Rs.2000/-qtl or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Incentives for Micro Nutrients",
+      "target": "Rs.500/-ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Incentives for Conoweeder and other Farm Implements",
+      "target": "Rs.3000/- implement per farmer or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Plant Protection Chemicals and Bio-Pesticides",
+      "target": "50% subsidy or Rs.500/- ha whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Distribution of Transplanter",
+      "target": "Rs.70,000/- or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "All farmers in the National Food Security Mission Rice districts",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_AMOUNT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Transplanter",
+      "target": "Rs.70,000",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_PERCENTAGE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Transplanter",
+      "target": "50%",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "PROJECT_AREA",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation Programme",
+      "target": "All Districts (Except Chennai)",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation Programme",
+      "target": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc.",
+      "key": 0
+    },
+    {
+      "relation": "HAS_AREA_OF_OPERATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "All Districts",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Land Shaping",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Land Levelling",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Land Reclamation",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Ploughing",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Puddling",
+      "key": 0
+    },
+    {
+      "relation": "HAS_DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Paddy Harvesting by Combine Harvester",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Hire charges of machinery",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Farmers of all categories",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Land Development Scheme",
+      "target": "Agricultural Engineering Department",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Engineering Department",
+      "target": "Assistant Executive Engineer, AED in the Revenue Division",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Engineering Department",
+      "target": "Executive Engineer, AED in the District",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Engineering Department",
+      "target": "Superintending Engineer, AED in the Region",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Engineering Department",
+      "target": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Engineering Department",
+      "target": "Phone 2435 2686 , 2435 2622",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Farmers of all categories",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Agricultural Mechanisation",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Dry Land Development",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Establishment of land resources inventory and GIS data base",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation",
+      "target": "Introduction of newly developed agricultural machinery / implements",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Agricultural Mechanisation",
+      "target": "Popularising conventional machinery / implements",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Dry Land Development",
+      "target": "Plastic lined farm pond with portable sprinkler unit",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Dry Land Development",
+      "target": "Unlined farm pond",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Dry Land Development",
+      "target": "Compartmental Bunding",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORK",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Establishment of land resources inventory and GIS data base",
+      "target": "Digitisation of cadastral maps of potential crop growing villages",
+      "key": 0
+    },
+    {
+      "relation": "DIGITISES",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Establishment of land resources inventory and GIS data base",
+      "target": "Cadastral maps of potential crop growing villages",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "All Districts (Except Chennai and Nilgiris)",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Percolation ponds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Major, medium and minor check dams",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Farm Ponds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Rejuvenation of unused wells",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Village tanks / Ooranies",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Kanchipuram, Thiruvallur, Villupuram, Cuddalore, Vellore, Salem, Erode, Namakkal, Trichy, Perambalur, Karur, Dindigul, Theni, Virudhunagar, Ramnad, Sivaganga, Thoothukudi, Coimbatore and Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "DETAILS_OF_WORKS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Replacement of old, inefficient electrical pumpsets with new BIS pumpsets and Renewal of Electrical accessories",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_FOR_SC_ST_FARMERS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "Pump sets below 5 HP",
+      "target": "Rs.3500 or 50% of the cost of the pump set Whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_FOR_OTHER_FARMERS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "Pump sets below 5 HP",
+      "target": "Rs.2500 or 25% of the cost of the pump set Whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_FOR_SC_ST_FARMERS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "Pump sets of 5 HP & above",
+      "target": "Rs.6000 or 50% of the cost of the pump set Whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_FOR_OTHER_FARMERS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "Pump sets of 5 HP & above",
+      "target": "Rs.5000 or 25% of the cost of the pump set Whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "HAS_SUBSIDY_FOR_SC_ST_FARMERS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits offered(Subsidy)",
+      "source": "Cost of renewal of panel and other electrical accessories",
+      "target": "Rs.1500 or 50% of the cost of panel Whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "State Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "100% by State Government",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "25 major crops",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "Farmers enrolled in this insurance scheme",
+      "key": 0
+    },
+    {
+      "relation": "OUTLAY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Crop Insurance Scheme",
+      "source": "Crop Insurance Scheme",
+      "target": "Rs.100.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Kerala",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Central & State Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "50:50 sharing basis between central and state government",
+      "key": 0
+    },
+    {
+      "relation": "HAS_FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "50:50 sharing basis between central and state government",
+      "key": 1
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Agricultural Insurance Corporation",
+      "key": 0
+    },
+    {
+      "relation": "ALLOCATED_AMOUNT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Rs.1.50 crores",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "paddy",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "banana",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "tapioca",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "ginger",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "turmeric",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "pineapple",
+      "key": 0
+    },
+    {
+      "relation": "ALLOCATED_AMOUNT_FOR_COCONUT_INSURANCE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Rs.0.25 crores",
+      "key": 0
+    },
+    {
+      "relation": "BENEFICIARIES",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Individual, Community, other",
+      "key": 0
+    },
+    {
+      "relation": "TOTAL_ALLOCATION_FOR_2009_10",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Rs.200 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Individual",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Community",
+      "key": 0
+    },
+    {
+      "relation": "HAS_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Other",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OTHER_BENEFICIARY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of National Agricultural Insurance Scheme (NAIS)",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Any farmer covered under this insurance programme",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_BENEFIT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "insurance coverage and financial support",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "farmers",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Department of Agriculture and Cooperation",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "local self government institutions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "All farmers loanee and non-loanee",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "50 percent in premium",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "General Insurance Corporation of India (GIC)",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Sum insured may extend to the value of threshold yield of the area insured",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "Schemes for Integrated Pest Management System",
+      "target": "State Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "Schemes for Integrated Pest Management System",
+      "target": "100% by State Government",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "Schemes for Integrated Pest Management System",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "FOCUSES_ON",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Schemes for Integrated Pest Management System",
+      "source": "Integrated Pest Management System",
+      "target": "Biocontrol measures",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "State Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "State Government",
+      "key": 1
+    },
+    {
+      "relation": "HAS_FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "100% by State Government",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "TARGET_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "TOTAL_OUTLAY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Rs.2300.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Sustainable Development of Rice Based Farming System",
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Increase average productivity of rice to around 3 tonnes per hectare",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Reference URL",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Kerala",
+      "key": 0
+    },
+    {
+      "relation": "SPONSORED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Central Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "100% Grant",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Government of Kerala",
+      "key": 0
+    },
+    {
+      "relation": "AIMS_TO",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Rejuvenate agriculture sector",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Provide incentives to the State for increasing public investment in agriculture and allied sectors",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Ensure agriculture plans are based on agro-climatic conditions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Reflect local needs/crops/priorities in agricultural plans",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Reduce yield gaps in important crops",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Maximise returns to farmers in agriculture and allied sectors",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Details of Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Bring about quantifiable changes in production and productivity",
+      "key": 0
+    },
+    {
+      "relation": "AIMS_AT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "4% annual growth in the agriculture sector",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Ministry of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "concerned State Agriculture Departments",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Seed production programmes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Land and other infrastructure development",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Assistance for purchase of HYV seed",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Assistance for soil ameliorants",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Plant protection in rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Promotion of INM in rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Marco Management Rice Development Schemes",
+      "target": "Assistance for seedicides",
+      "key": 0
+    },
+    {
+      "relation": "AIMS_TO_INCREASE_PRODUCTIVITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minikit Programme for Rice",
+      "target": "newly released hybrid/high yielding varieties",
+      "key": 0
+    },
+    {
+      "relation": "REACHES_FARMERS_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minikit Programme for Rice",
+      "target": "State Departments of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minikit Programme for Rice",
+      "target": "100% funding by the Government of India",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minikit Programme for Rice",
+      "target": "All states",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minikit Programme for Rice",
+      "target": "Department of Agriculture & Cooperation",
+      "key": 0
+    },
+    {
+      "relation": "IS_PART_OF",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "National Food Security Mission Rice",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_TRAINING",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_TRAINING",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Master Trainers",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_TRAINING",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Extension Workers",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Promotion of Integrated Pest Management",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "CONTACTS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Plant Protection Adviser",
+      "target": "Directorate of Plant Protection, Quarantine & Storage, Govt. of India",
+      "key": 0
+    },
+    {
+      "relation": "HAS_CONTACT_NUMBER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Directorate of Plant Protection, Quarantine & Storage, Govt. of India",
+      "target": "01295413985",
+      "key": 0
+    },
+    {
+      "relation": "HAS_FAX_NUMBER",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Directorate of Plant Protection, Quarantine & Storage, Govt. of India",
+      "target": "0129-5412125",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Creation of scientific storage capacity",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Promotion of grading, standardization and quality control",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Prevention of distress sale",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Group of financial institutions/banks",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Agricultural marketing infrastructure",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS_LOCATION",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_LOAN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pledge Loan Scheme",
+      "target": "Rs. 50000 or 60% of agricultural produce value",
+      "key": 0
+    },
+    {
+      "relation": "HAS_INTEREST_RATE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pledge Loan Scheme",
+      "target": "8% and 12.5%",
+      "key": 0
+    },
+    {
+      "relation": "HAS_LOAN_PERIOD",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pledge Loan Scheme",
+      "target": "90 days",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pledge Loan Scheme",
+      "target": "Pledge of agricultural produce",
+      "key": 0
+    },
+    {
+      "relation": "IMPLEMENTED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Pledge Loan Scheme",
+      "target": "132 markets",
+      "key": 0
+    },
+    {
+      "relation": "TARGETS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit Facilities",
+      "target": "Small and marginal farmers",
+      "key": 0
+    },
+    {
+      "relation": "AIMS_FOR_GROWTH_RATE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit Facilities",
+      "target": "4 percent",
+      "key": 0
+    },
+    {
+      "relation": "DISBURSED_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Co-operatives",
+      "key": 0
+    },
+    {
+      "relation": "DISBURSED_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Commercial Banks",
+      "key": 0
+    },
+    {
+      "relation": "DISBURSED_THROUGH",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Regional Rural Banks",
+      "key": 0
+    },
+    {
+      "relation": "OFFERED_AS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Short term loans",
+      "key": 0
+    },
+    {
+      "relation": "OFFERED_AS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Medium term loans",
+      "key": 0
+    },
+    {
+      "relation": "OFFERED_AS",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Institutional Credit",
+      "target": "Long term credit facilities",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "CropLoan",
+      "target": "To meet cultivation expenses for various crops as short-term loan",
+      "key": 0
+    },
+    {
+      "relation": "HAS_REPAYMENT_PERIOD",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "CropLoan",
+      "target": "18 months",
+      "key": 0
+    },
+    {
+      "relation": "HAS_OBJECTIVE",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Produce Marketing Loan",
+      "target": "To help farmers to store produce on their own to avoid distress sale",
+      "key": 0
+    },
+    {
+      "relation": "HAS_REPAYMENT_PERIOD",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Produce Marketing Loan",
+      "target": "6 months",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "All agriculture clients having good track record for the last two years.",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Minimum credit limit is Rs. 3000/-",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Credit limit is based on operational land holding, cropping pattern and scale of finance.",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Valid for 3 years subject to annual review.",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Covers personal insurance against death for maximum amount of Rs. 50,000",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Covers personal insurance against permanent disability for maximum amount of Rs. 25,000",
+      "key": 0
+    },
+    {
+      "relation": "HAS_ELIGIBILITY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Agricultural Term Loan",
+      "target": "All categories of farmers (small/medium and agricultural labourers)",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_DOCUMENT",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Agricultural Term Loan",
+      "target": "Necessary experience in the activity and required area",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Agricultural Term Loan",
+      "target": "Direct finance to farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_REPAYMENT_PERIOD",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Agricultural Term Loan",
+      "target": "3 to 15 years",
+      "key": 0
+    },
+    {
+      "relation": "FUNDED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Central Government",
+      "key": 0
+    },
+    {
+      "relation": "FUNDING_PATTERN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "100% central sponsored",
+      "key": 0
+    },
+    {
+      "relation": "COVERS_CROP",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum support price scheme",
+      "target": "Rice",
+      "key": 0
+    },
+    {
+      "relation": "PROVIDES_SUBSIDY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Minimum Support Price",
+      "key": 0
+    },
+    {
+      "relation": "IS_IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "IS_IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "IS_IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "IS_IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "IS_IMPLEMENTED_IN",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price Scheme",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "IS_DETERMINED_BY",
+      "section": "Schemes - 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts: - Benefits",
+      "source": "Minimum Support Price",
+      "target": "Commission for Agricultural Costs and Prices",
+      "key": 0
+    }
+  ]
+}
